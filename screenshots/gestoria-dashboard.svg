@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600" font-family="Inter, Segoe UI, sans-serif">
+  <rect width="1000" height="600" fill="#f4f5fb"/>
+  <!-- sidebar -->
+  <rect width="220" height="600" fill="#1e1b4b"/>
+  <g transform="translate(24,28)">
+    <rect width="34" height="34" rx="9" fill="#6366f1"/><text x="9" y="24" font-size="18">🧾</text>
+    <text x="46" y="16" fill="#fff" font-size="16" font-weight="700">GestorIA</text>
+    <text x="46" y="32" fill="#a5b4fc" font-size="10">Administrativo IA</text>
+  </g>
+  <g font-size="13" fill="#c7d2fe">
+    <rect x="14" y="90" width="192" height="34" rx="9" fill="#6366f1"/><text x="30" y="112" fill="#fff">🏠 Dashboard</text>
+    <text x="30" y="156" fill="#a5b4fc">👥 Clientes</text>
+    <text x="30" y="192" fill="#a5b4fc">📄 Facturas</text>
+    <text x="30" y="228" fill="#a5b4fc">💸 Gastos</text>
+    <text x="30" y="264" fill="#a5b4fc">👷 Nóminas</text>
+    <text x="30" y="300" fill="#a5b4fc">📁 Documentos</text>
+  </g>
+  <!-- topbar -->
+  <text x="248" y="46" fill="#1e1b4b" font-size="22" font-weight="800">Dashboard</text>
+  <text x="248" y="66" fill="#6b7280" font-size="12">Resumen del ejercicio · 2026</text>
+  <rect x="828" y="28" width="148" height="36" rx="10" fill="#6366f1"/><text x="848" y="51" fill="#fff" font-size="13" font-weight="600">+ Nueva factura</text>
+  <!-- KPI cards -->
+  <g>
+    <rect x="248" y="92" width="232" height="104" rx="14" fill="#fff" stroke="#e5e7eb"/>
+    <text x="270" y="124" fill="#6b7280" font-size="12">Facturación</text>
+    <text x="270" y="160" fill="#111827" font-size="26" font-weight="800">128.450 €</text>
+    <text x="270" y="182" fill="#16a34a" font-size="11">▲ 12% vs anterior</text>
+    <rect x="496" y="92" width="232" height="104" rx="14" fill="#fff" stroke="#e5e7eb"/>
+    <text x="518" y="124" fill="#6b7280" font-size="12">Gastos</text>
+    <text x="518" y="160" fill="#111827" font-size="26" font-weight="800">71.200 €</text>
+    <text x="518" y="182" fill="#dc2626" font-size="11">▲ 4% vs anterior</text>
+    <rect x="744" y="92" width="232" height="104" rx="14" fill="#1e1b4b"/>
+    <text x="766" y="124" fill="#a5b4fc" font-size="12">Beneficio</text>
+    <text x="766" y="160" fill="#fff" font-size="26" font-weight="800">57.250 €</text>
+    <text x="766" y="182" fill="#86efac" font-size="11">Margen 44.6%</text>
+  </g>
+  <!-- chart -->
+  <rect x="248" y="212" width="480" height="240" rx="14" fill="#fff" stroke="#e5e7eb"/>
+  <text x="270" y="244" fill="#111827" font-size="14" font-weight="700">Facturación vs gastos</text>
+  <g>
+    <polyline points="270,420 330,400 390,360 450,370 510,330 570,300 630,310 690,270" fill="none" stroke="#6366f1" stroke-width="3"/>
+    <polyline points="270,430 330,425 390,410 450,415 510,405 570,395 630,400 690,385" fill="none" stroke="#f59e0b" stroke-width="3"/>
+    <circle cx="690" cy="270" r="4" fill="#6366f1"/><circle cx="690" cy="385" r="4" fill="#f59e0b"/>
+  </g>
+  <!-- AI panel -->
+  <rect x="744" y="212" width="232" height="240" rx="14" fill="#eef2ff" stroke="#c7d2fe"/>
+  <text x="766" y="244" fill="#4338ca" font-size="14" font-weight="700">🤖 Asistente IA</text>
+  <rect x="766" y="262" width="188" height="60" rx="10" fill="#fff"/>
+  <text x="780" y="288" fill="#374151" font-size="11">"Resume los impuestos del</text>
+  <text x="780" y="304" fill="#374151" font-size="11">trimestre y vencimientos."</text>
+  <rect x="766" y="332" width="188" height="92" rx="10" fill="#6366f1"/>
+  <text x="780" y="356" fill="#e0e7ff" font-size="11">IVA 1T: 8.420 € · vence 20/04</text>
+  <text x="780" y="376" fill="#e0e7ff" font-size="11">IRPF: 3.200 € · 3 facturas</text>
+  <text x="780" y="396" fill="#e0e7ff" font-size="11">pendientes de cobro.</text>
+  <text x="780" y="416" fill="#c7d2fe" font-size="10">generado por IA</text>
+  <!-- recent invoices -->
+  <rect x="248" y="468" width="728" height="108" rx="14" fill="#fff" stroke="#e5e7eb"/>
+  <text x="270" y="498" fill="#111827" font-size="13" font-weight="700">Facturas recientes</text>
+  <g font-size="11" fill="#374151">
+    <text x="270" y="524">F-2026-141   ·   Cliente Demo S.L.   ·   2.420 €</text><rect x="900" y="514" width="56" height="16" rx="8" fill="#dcfce7"/><text x="908" y="526" fill="#16a34a">Cobrada</text>
+    <text x="270" y="548">F-2026-140   ·   Comercio Ficticio   ·   1.180 €</text><rect x="900" y="538" width="56" height="16" rx="8" fill="#fef9c3"/><text x="906" y="550" fill="#ca8a04">Pendiente</text>
+  </g>
+</svg>
